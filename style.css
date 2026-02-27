@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0 auto;
+}
+
+body{
+    font-size: 20px;
+    background: linear-gradient(rgb(5, 139, 196), rgb(8, 8, 178), rgb(170, 192, 239))
+}
